@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0",
+  "sequenceLength": 30,
+  "numHandSlots": 2,
+  "landmarksPerHand": 21,
+  "coordsPerLandmark": 3,
+  "shapeFeaturesPerHand": 63,
+  "globalFeaturesPerHand": 4,
+  "featuresPerHand": 67,
+  "featureDim": 134,
+  "featureSpec": "v1:2hands_x_(21x3_wrist_norm_scale_norm + wrist_xyz_centered + present)_134dim",
+  "classes": [
+    { "id": "hello", "label": "Hello" },
+    { "id": "thank_you", "label": "Thank You" },
+    { "id": "yes", "label": "Yes" },
+    { "id": "no", "label": "No" },
+    { "id": "i_love_you", "label": "I Love You" },
+    { "id": "how_are_you", "label": "How Are You" },
+    { "id": "i_am_fine", "label": "I Am Fine" },
+    { "id": "i_am_hungry", "label": "I Am Hungry" },
+    { "id": "what_are_you_doing", "label": "What Are You Doing" },
+    { "id": "i_am_studying", "label": "I Am Studying" },
+    { "id": "neutral", "label": "Neutral" }
+  ]
+}
